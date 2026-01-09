@@ -1,3 +1,3 @@
 [submodule "advisor_private"]
-	path = ideas
+	path = advisor_private
 	url = https://github.com/rwHiveAqua/advisor_private.git
